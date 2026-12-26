@@ -2,9 +2,9 @@
 
 ## Project Overview
 
-A comprehensive market research and marketing management portfolio case study focused on understanding consumer purchasing behaviour, brand preferences, price sensitivity, brand loyalty and the influence of digital marketing among Indian college students.
+A comprehensive market research and brand management portfolio case study examining consumer purchasing behaviour, brand preferences, price sensitivity, social media influence and customer loyalty among Indian college students.
 
-The project combines published secondary research, simulated survey data, statistical analysis and competitive benchmarking to develop consumer-focused marketing recommendations.
+The project integrates published secondary research, simulated consumer data, statistical hypothesis testing, competitive benchmarking, individual brand SWOT analysis and strategic marketing recommendations to demonstrate structured business research and data-driven decision-making.
 
 ## Student Profile
 
@@ -15,45 +15,62 @@ The project combines published secondary research, simulated survey data, statis
 
 ## Project Objectives
 
-- Examine factors influencing consumer purchasing decisions.
-- Evaluate consumer brand preferences and purchasing patterns.
-- Assess price sensitivity and product quality perception.
-- Analyze the influence of social media and digital marketing.
-- Evaluate customer loyalty and brand-switching behaviour.
-- Demonstrate statistical hypothesis testing.
-- Develop evidence-informed marketing recommendations.
-
-## Tools & Technologies
-
-- Microsoft Excel
-- Statistical Analysis
-- Descriptive Statistics
-- Chi-Square Analysis
-- Cross-Tabulation
-- Likert-Scale Analysis
-- Survey Questionnaire Design
-- SWOT Analysis
-- Competitive Benchmarking
-- Microsoft PowerPoint
+- Identify key factors influencing consumer purchasing decisions.
+- Evaluate consumer brand preferences and purchasing behaviour.
+- Analyze price sensitivity and product quality perception.
+- Assess social media influence and customer engagement.
+- Examine brand loyalty and switching behaviour.
+- Demonstrate statistical hypothesis testing using Microsoft Excel.
+- Evaluate competitive positioning through brand-specific SWOT analysis.
+- Formulate evidence-informed strategic marketing recommendations.
 
 ## Research Framework
 
 | Research Component | Details |
 |---|---|
-| Research Design | Descriptive and quantitative |
-| Target Population | College students in India |
-| Illustrative Sample Size | 200 simulated respondents |
-| Survey Instrument | 19-question structured questionnaire |
-| Hypotheses | 5 research hypotheses |
-| Data Sources | Published secondary research and simulated survey data |
-| Analytical Tool | Microsoft Excel |
-| Research Themes | Purchasing behaviour, brand preference, price sensitivity and loyalty |
+| Research Design | Descriptive, Quantitative and Cross-Sectional |
+| Target Population | College Students in India |
+| Simulated Respondent Profiles | 200 |
+| Survey Questionnaire | 19 Questions |
+| Research Hypotheses | 5 |
+| Competitor Brands | Zudio, Myntra, Nykaa and boAt |
+| Data Sources | Published Secondary Research and Simulated Data |
+| Statistical Tool | Microsoft Excel |
+| Research Report | 30 Pages |
+| Project Presentation | 12 Slides |
+| Excel Workbook | 9 Worksheets |
 
-The survey questionnaire is designed for future primary research. No actual primary survey has been conducted.
+## Tools & Technologies
+
+- Microsoft Excel
+- Microsoft PowerPoint
+- Microsoft Word
+- Descriptive Statistics
+- Cross-Tabulation
+- Chi-Square Analysis
+- Likert-Scale Analysis
+- Statistical Hypothesis Testing
+- Competitive Benchmarking
+- SWOT Analysis
+- Survey Questionnaire Design
+
+## Excel Workbook Structure
+
+| Worksheet | Description |
+|---|---|
+| README | Workbook instructions and research integrity disclosures |
+| Codebook | Survey questions, response options and dataset definitions |
+| Simulated_Data | Dataset containing 200 simulated respondent profiles |
+| Analysis | Descriptive statistics, consumer insights and visualizations |
+| Crosstabs | Cross-tabulation and chi-square calculations |
+| Hypotheses | Evaluation of five research hypotheses |
+| Verified_Evidence | Published evidence, references and verification status |
+| Brand_Comparison | Comparative analysis of four consumer brands |
+| Brand_SWOT | Individual SWOT analysis of Zudio, Myntra, Nykaa and boAt |
 
 ## Dataset Overview
 
-The illustrative dataset contains 200 simulated respondent profiles covering:
+The project uses a simulated dataset comprising 200 respondent profiles, covering:
 
 - Demographic characteristics
 - Monthly discretionary spending
@@ -62,25 +79,26 @@ The illustrative dataset contains 200 simulated respondent profiles covering:
 - Brand selection factors
 - Social media engagement
 - Price and quality perception
-- Brand loyalty and switching behaviour
-- Trust in marketing and information sources
+- Consumer trust
+- Brand loyalty
+- Brand-switching behaviour
 
-The dataset is designed to demonstrate market research and statistical analysis techniques without using real personal information.
+The dataset is generated for educational and analytical demonstration purposes and does not contain actual primary survey responses.
 
-## Key Findings from Simulated Data
+## Key Research Findings
 
 | Research Indicator | Calculated Result |
 |---|---:|
-| Simulated Respondents | 200 |
-| Product Quality as Primary Purchase Factor | 32.5% |
-| Price and Value as Primary Purchase Factor | 21.5% |
-| Brand Reputation as Primary Purchase Factor | 16.5% |
+| Simulated Respondent Profiles | 200 |
+| Product Quality Preference | 32.5% |
+| Price and Value Preference | 21.5% |
+| Brand Reputation Preference | 16.5% |
 | Instagram as Most Influential Platform | 51.5% |
 | Willingness to Switch Brands | 58% |
 | Consistent Brand Loyalty | 7% |
 | Trust in Friends' Recommendations | 4.24 / 5 |
 
-These findings describe the simulated dataset and should not be interpreted as actual consumer survey results.
+All results above are calculated from simulated data.
 
 ## Brand Selection Factors
 
@@ -94,14 +112,14 @@ These findings describe the simulated dataset and should not be interpreted as a
 | Friends' Recommendations | 6.5% |
 | Influencer Recommendations | 1.5% |
 
-## Statistical Hypothesis Analysis
+## Statistical Hypothesis Testing
 
 | Hypothesis | Illustrative Result |
 |---|---|
 | Product quality is prioritized over price | Descriptively supported |
 | Friends and reviews are trusted more than influencers | Descriptively supported |
 | Social media usage is associated with purchasing behaviour | Not statistically significant at the 5% level |
-| Lower spending capacity is associated with preference for lower prices | Descriptively supported |
+| Lower spending capacity is associated with lower-price preferences | Descriptively supported |
 | Unconditional brand loyalty is limited | Descriptively supported |
 
 ### Chi-Square Test Results
@@ -114,113 +132,135 @@ These findings describe the simulated dataset and should not be interpreted as a
 | Significance Level | 0.05 |
 | Statistical Decision | Fail to reject the null hypothesis |
 
-The test demonstrates the statistical analysis workflow using simulated data. It does not establish a relationship within the actual student population.
+The chi-square test demonstrates the statistical hypothesis testing methodology. Since the p-value exceeds the significance level of 0.05, the null hypothesis cannot be rejected.
+
+The result is based on simulated data and does not establish actual consumer behaviour.
 
 ## Competitor Benchmarking
 
 | Brand | Business Category | Strategic Positioning |
 |---|---|---|
-| Zudio | Fashion Retail | Affordable, trend-oriented fashion |
+| Zudio | Fashion Retail | Affordable and trend-oriented fashion |
 | Myntra | Fashion E-Commerce | Digital fashion discovery and marketplace convenience |
-| Nykaa | Beauty and Lifestyle | Curated products and omnichannel retail |
+| Nykaa | Beauty and Lifestyle | Product curation and omnichannel retail |
 | boAt | Consumer Electronics | Value-oriented lifestyle technology |
 
-Brand positioning is an analytical assessment informed by published secondary sources.
+## Individual Brand SWOT Analysis
 
-## SWOT Analysis
+### Zudio
 
-### Strengths
+- **Strengths:** Affordable positioning and established physical retail presence.
+- **Weaknesses:** Dependence on store-led expansion.
+- **Opportunities:** Growing demand in Tier-II and Tier-III cities.
+- **Threats:** Increasing competition and price-sensitive consumers.
 
-- Digitally accessible target audience.
-- Opportunities for personalized consumer engagement.
-- Importance of peer recommendations and product reviews.
-- Potential demand for quality-focused value propositions.
+### Myntra
 
-### Weaknesses
+- **Strengths:** Digital marketplace reach and broad product assortment.
+- **Weaknesses:** Competitive operating costs and profitability pressures.
+- **Opportunities:** Emerging consumer segments and digital commerce growth.
+- **Threats:** Marketplace competition and changing consumer preferences.
 
-- Limited discretionary spending among some students.
-- Price sensitivity and conditional brand loyalty.
-- Challenges in converting digital engagement into purchases.
+### Nykaa
 
-### Opportunities
+- **Strengths:** Curated beauty products, brand recognition and omnichannel presence.
+- **Weaknesses:** Concentration in beauty and personal care.
+- **Opportunities:** Expansion into emerging beauty and wellness markets.
+- **Threats:** Growing competition from direct-to-consumer beauty brands.
 
-- Student-focused marketing campaigns.
-- Emerging consumer markets in Tier-II and Tier-III cities.
-- Personalized promotions and affordable product offerings.
-- User-generated content and campus engagement programmes.
+### boAt
 
-### Threats
+- **Strengths:** Established positioning in lifestyle audio and consumer electronics.
+- **Weaknesses:** Dependence on core product categories.
+- **Opportunities:** Product diversification and international expansion.
+- **Threats:** Competitive pricing and changing technology preferences.
 
-- Intense competitive pressure.
-- Consumer willingness to switch brands.
-- Changing purchasing preferences and digital marketing trends.
-- Price competition across consumer categories.
+These SWOT assessments combine published secondary evidence and analytical interpretation.
 
 ## Research Methodology
 
 1. Identification of the research problem.
-2. Review of published market research and secondary evidence.
+2. Review of published secondary research.
 3. Formulation of research objectives and hypotheses.
-4. Design of a structured survey questionnaire.
-5. Preparation of an illustrative respondent dataset.
-6. Excel-based descriptive and statistical analysis.
-7. Competitor benchmarking and SWOT analysis.
-8. Development of strategic marketing recommendations.
+4. Development of a structured survey questionnaire.
+5. Preparation of simulated respondent data.
+6. Data organization and validation.
+7. Excel-based descriptive statistical analysis.
+8. Cross-tabulation and chi-square hypothesis testing.
+9. Competitor benchmarking and individual SWOT analysis.
+10. Interpretation of findings.
+11. Development of strategic marketing recommendations.
+12. Documentation of research limitations and source verification status.
 
 ## Strategic Marketing Recommendations
 
 - Prioritize product quality and transparent customer communication.
 - Develop pricing strategies that balance affordability and perceived value.
-- Use social media for product discovery and customer education.
+- Utilize social media for product discovery and consumer education.
 - Encourage authentic customer reviews and peer recommendations.
-- Test personalized loyalty programmes and student-focused benefits.
-- Explore regional marketing opportunities in emerging consumer markets.
+- Develop targeted loyalty programmes and student-focused benefits.
+- Explore emerging consumer markets in Tier-II and Tier-III cities.
+- Evaluate marketing effectiveness through measurable performance indicators.
 
-These are proposed strategies, not implemented campaign results.
+These recommendations are proposed strategies, not implemented marketing campaign results.
 
 ## Repository Structure
 
 | File | Description |
 |---|---|
-| [Research Report](Consumer_Behaviour_Research_Report.pdf) | Comprehensive market research report |
-| [Excel Analysis Workbook](Consumer_Behaviour_Analysis_Workbook.xlsx) | Simulated data, statistical analysis and hypothesis testing |
-| [Project Presentation](Consumer_Behaviour_Presentation.pptx) | Professional research presentation |
-| [Survey Questionnaire](Student_Survey_Questionnaire.docx) | Structured questionnaire for future primary research |
-| [Editable Research Report](Consumer_Behaviour_Research_Report.docx) | Editable version of the project report |
+| [Professional Research Report](Consumer_Behaviour_Research_Report.pdf) | Comprehensive 30-page market research report |
+| [Excel Analysis Workbook](Consumer_Behaviour_Analysis_Workbook.xlsx) | Nine-sheet analytical workbook containing simulated data, statistical analysis and SWOT assessment |
+| [Project Presentation](Consumer_Behaviour_Presentation.pptx) | Professional 12-slide research presentation |
+| [Student Survey Questionnaire](Student_Survey_Questionnaire.docx) | Structured 19-question questionnaire for future primary research |
+| [Editable Research Report](Consumer_Behaviour_Research_Report.docx) | Editable version of the professional research report |
 
 ## How to Explore This Project
 
-1. Review the professional research report.
+1. Download and review the professional research report.
 2. Open the Excel analysis workbook.
-3. Examine the simulated respondent dataset.
-4. Review descriptive statistics and cross-tabulations.
-5. Explore the hypothesis testing methodology.
-6. Examine the competitor benchmarking and SWOT analysis.
-7. Review the questionnaire for potential future primary research.
-8. Validate the illustrative findings through independently collected survey data.
+3. Review the workbook instructions and questionnaire codebook.
+4. Examine the simulated respondent dataset.
+5. Explore descriptive statistics and consumer behaviour visualizations.
+6. Review cross-tabulations and statistical hypothesis calculations.
+7. Examine individual brand SWOT analysis.
+8. Review secondary research references and verification status.
+9. Explore the survey questionnaire for potential future primary research.
 
 ## Skills Covered
 
 - Market Research
 - Consumer Behaviour Analysis
-- Brand Management
 - Marketing Analytics
+- Brand Management
 - Statistical Analysis
 - Research Methodology
-- Survey Design
+- Survey Questionnaire Design
 - Hypothesis Testing
+- Chi-Square Analysis
 - Competitive Intelligence
 - SWOT Analysis
 - Strategic Marketing
 - Microsoft Excel
-- Business Communication
+- Business Reporting
+- Professional Presentation
 
-## Project Limitations
+## Research Integrity and Limitations
 
-This is an AI-guided educational portfolio case study combining published secondary research and simulated respondent data.
+This project is an AI-guided educational portfolio case study that combines published secondary research, simulated respondent data and a proposed primary research framework.
 
-No real primary survey has been conducted. The simulated findings and statistical test results demonstrate analytical techniques rather than establish actual consumer behaviour.
+No actual primary survey responses have been collected.
 
-Published secondary research may cover broader Gen Z populations rather than college students exclusively. External evidence should be reviewed for source reliability, methodological limitations and relevance.
+The simulated dataset of 200 respondents is used exclusively to demonstrate statistical and analytical techniques. The results should not be generalized to the actual college student population.
 
-Independent primary research would be required before generalizing the findings or implementing commercial marketing strategies.
+Published secondary research and analyst interpretations are identified separately throughout the project. The evidence worksheet also documents whether sources were reviewed in full or reported through search extracts.
+
+Independent source verification and future primary research are required before implementing commercial marketing strategies or drawing population-wide conclusions.
+
+## Connect With Me
+
+- **LinkedIn:** [Prarthana Kumari](https://www.linkedin.com/in/prarthana-kumari-a29103342/)
+- **GitHub:** [prarthanakumari108-BBA](https://github.com/prarthanakumari108-BBA)
+
+---
+
+*Business Research | Consumer Insights | Brand Management | Data-Driven Decision-Making*
